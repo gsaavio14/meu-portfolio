@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green:    #2d6a2d;
+  --green-l:  #4a9e4a;
+  --green-xl: #d4edda;
+  --earth:    #7a4f2d;
+  --earth-l:  #c47c3e;
+  --earth-xl: #fef0e0;
+  --sky:      #1a6fa0;
+  --sky-l:    #5ba8d4;
+  --sky-xl:   #e0f2fc;
+  --yellow:   #e8b400;
+  --yellow-l: #fff3b0;
+  --bg:       #fafdf6;
+  --text:     #1a2418;
+  --muted:    #5a6b55;
+  --border:   #d0e0c8;
+  --card:     #ffffff;
+  --radius:   16px;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #1a5276;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+p, li {
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+ul {
+  padding-left: 20px;
+}
